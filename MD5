@@ -1,0 +1,17 @@
+aacc880e12dd23b48036e20558db3d02 *DESCRIPTION
+7310c84ed9e57ae4072259caa38cf4f4 *LICENSE
+7cca82baa61d85d8157ec1c5f32bfdf3 *NAMESPACE
+bb6bfdc2b0f959097a618b577334fe55 *R/TimeTraits.R
+f0de60248eaf50725c876957ce5e9b7a *R/filter_curves.R
+71cbbc93f21728644d5543e6bd0bb3ac *R/functional_traits.R
+84719aced0a405fd5419c7a45a3b149e *R/mydata_example.R
+9a8dc4617d30f457cf48e4960c5baec1 *R/select_basis_lambda_LOOCV.R
+a7e7635a6dbeb49f59f36904201427e6 *R/smooth_fun.R
+b7e97fe338a13e9e9d0cc2013c787ad6 *README.md
+0ee7170fe0a33ac35e6fff773e7ac0e7 *data/mydata_example.RData
+bef91135a16d6fc3710fa89295f7c766 *man/TimeTraits-package.Rd
+85896fa8e08caca4f87567295ca0eeae *man/filter_curves.Rd
+3d845aefc18d183246d7a528c6d93bbf *man/functional_traits.Rd
+31e0a727a5ac76c3a83c5a2518b4e275 *man/mydata_example.Rd
+a2e81b8d39f84db4a2023f365dc8aaf9 *man/select_basis_lambda_LOOCV.Rd
+818488d9b9fabe915d05fae2aca54c65 *man/smooth_fun.Rd
